@@ -1359,6 +1359,8 @@ MaterialStorage::MaterialStorage() {
 		actions.renames["LIGHT_AREA_SPECULAR_MULTIPLIER"] = "area_specular";
 		actions.renames["LIGHT"] = "light";
 		actions.renames["ATTENUATION"] = "attenuation";
+		actions.renames["LIGHT_FALLOFF"] = "1.0";
+		actions.renames["LIGHT_SHADOW"] = "1.0";
 		actions.renames["DIFFUSE_LIGHT"] = "diffuse_light";
 		actions.renames["SPECULAR_LIGHT"] = "specular_light";
 
